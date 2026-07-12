@@ -1,3 +1,5 @@
+*By kaiboyjiang*
+
 Yay! You've discovered the Bunrodea. Now you can murder them and steal lots of their stuff. The timeline is:
 - Discover their space
 - Steal from them. Shoot them! Capture their ships! You can even murder the non-hostile civilians.
