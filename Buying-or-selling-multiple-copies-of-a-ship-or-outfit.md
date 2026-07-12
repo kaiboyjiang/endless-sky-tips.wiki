@@ -1,3 +1,5 @@
+*By kaiboyjiang*
+
 Hold
 - Shift for 5x
 - Ctrl for 20x
