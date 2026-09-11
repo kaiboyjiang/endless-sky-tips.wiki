@@ -3,7 +3,7 @@
 Yay! You've discovered the Bunrodea. Now you can murder them and steal lots of their stuff. The timeline is:
 - Discover their space
 - Steal from them. Shoot them! Capture their ships! You can even murder the non-hostile civilians.
-- Once you have an adequate (3000 captured ships) quantity of ships and tech, trigger the intro mission by landing at any human planet.
+- Once you have an adequate (3000 captured ships) quantity of ships and tech, trigger the intro mission by landing at any human planet (has a random chance, might take a few tries).
 - The Bunrodea will have followed you in a cloaked ship, and some conversation ensues, leading to you being summoned to their home planet.
 - Once you arrive at their home planet, you simply apologize to their queen. They're all happy again!
 - They'll open up a few worlds with outfitters. From these, you can ferry in some JDs, equip the ships with them, and take them out of Bunrodea space, which is otherwise inaccessible.
